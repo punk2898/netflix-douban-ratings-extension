@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Netflix Douban Ratings</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup-shell">
+      <header class="popup-header">
+        <div class="brand">
+          <img src="icons/icon32.png" alt="">
+          <div>
+            <h1>豆瓣评分</h1>
+            <p id="summaryText">正在读取当前页面...</p>
+          </div>
+        </div>
+        <div class="metric-row">
+          <span class="metric">
+            <strong id="ratedCount">0</strong>
+            <small>有评分</small>
+          </span>
+          <span class="metric">
+            <strong id="cacheCount">0</strong>
+            <small>缓存</small>
+          </span>
+        </div>
+      </header>
+
+      <section class="popup-grid">
+        <aside class="sidebar">
+          <section class="panel controls">
+            <div class="section-head">
+              <h2>筛选</h2>
+            </div>
+            <label>
+              分类
+              <select id="categorySelect"></select>
+            </label>
+            <label>
+              最低分
+              <input id="minScoreInput" type="number" min="0" max="10" step="0.1" value="0">
+            </label>
+          </section>
+
+          <section class="panel settings">
+            <div class="section-head">
+              <h2>评分源</h2>
+            </div>
+            <label>
+              后端接口
+              <input id="backendUrlInput" type="url" placeholder="http://localhost:8787/resolve">
+            </label>
+            <label class="check-row">
+              <input id="builtinDoubanInput" type="checkbox">
+              使用内置豆瓣评分库
+            </label>
+            <div class="button-row">
+              <button id="saveSettingsButton" type="button">保存</button>
+              <button id="clearCacheButton" type="button">清缓存</button>
+            </div>
+            <p id="statusText" class="status"></p>
+          </section>
+        </aside>
+
+        <section class="panel ranking-panel">
+          <div class="section-head">
+            <h2>当前页排行</h2>
+            <span id="rankingCount" class="section-count">0</span>
+          </div>
+          <section id="leaderboard" class="leaderboard" aria-live="polite"></section>
+        </section>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

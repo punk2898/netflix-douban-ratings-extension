@@ -1,0 +1,49 @@
+.nfdbr-badge {
+  align-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 6px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+  color: #ffffff;
+  display: inline-flex;
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  gap: 4px;
+  left: 8px;
+  letter-spacing: 0;
+  line-height: 1;
+  max-width: calc(100% - 16px);
+  overflow: hidden;
+  padding: 5px 7px;
+  pointer-events: none;
+  position: absolute;
+  text-overflow: ellipsis;
+  top: 8px;
+  white-space: nowrap;
+  z-index: 20;
+}
+
+.nfdbr-score-great {
+  background: rgba(42, 143, 82, 0.96);
+}
+
+.nfdbr-score-good {
+  background: rgba(76, 123, 40, 0.96);
+}
+
+.nfdbr-score-ok {
+  background: rgba(153, 104, 20, 0.96);
+}
+
+.nfdbr-score-low {
+  background: rgba(168, 40, 40, 0.96);
+}
+
+.nfdbr-score-empty {
+  background: rgba(60, 60, 60, 0.94);
+}
+
+.nfdbr-source-weak {
+  border-style: dashed;
+  opacity: 0.9;
+}
